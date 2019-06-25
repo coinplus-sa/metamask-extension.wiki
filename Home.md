@@ -24,6 +24,7 @@ index 35c6331e8..45bc1f519 100644
 
 ```
 - browserify adds a bit of minification as well. After have all the dependencies, change the following file
-
-    rm metamask-extension/node_modules/browserify/node_modules/browser-pack/_prelude.js
-    ln -s metamask-extension/node_modules/browserify/node_modules/browser-pack/prelude.js metamask-extension/node_modules/browserify/node_modules/browser-pack/_prelude.js
+```
+rm metamask-extension/node_modules/browserify/node_modules/browser-pack/_prelude.js
+ln -s metamask-extension/node_modules/browserify/node_modules/browser-pack/prelude.js metamask-extension/node_modules/browserify/node_modules/browser-pack/_prelude.js
+```
